@@ -1,0 +1,31 @@
+#academy{position:fixed;inset:48px 0 24px 47px;z-index:69;background:#212127;color:#faf6ee;display:grid;grid-template:62px minmax(0,1fr)/204px 341px minmax(0,1fr)}
+#aBar,#aTools{display:flex;align-items:center;gap:12px;padding:12px 20px}
+#aBar{grid-column:span 3;background:#17171b;border-bottom:1px solid #363640}
+#aBar strong{font-size:17px;color:#99dfce}
+#aBar span{margin-left:auto;color:#c5bfc7}
+#aNav{padding:22px 11px;background:#1a1a1f}
+#aNav button{display:block;width:100%;text-align:left;background:none;color:#b9b6c1;padding:13px 10px;margin-bottom:6px;font-size:14px}
+#aNav .on,#aNav button:hover{background:#2c403e;color:#a6ead0}
+#aLesson{padding:30px 20px;overflow:auto;line-height:1.55;font-size:15px}
+#aLesson small{padding:0;color:#ffbe7b;letter-spacing:2px}
+#aLesson h1{font-size:24px;line-height:1.14;margin:12px 0}
+#aLesson p{color:#d8d1d9}
+#aTask{background:#36363f;border-radius:10px;padding:14px;cursor:pointer;margin:20px 0}
+#aExample{font:14px/1.5 monospace;color:#f8cc81;white-space:pre-wrap;overflow-wrap:anywhere}
+#aAsk,#aHint{margin:4px 8px 8px 0;padding:9px 13px;font-size:14px}
+#aReply{color:#a7e4d6;font-size:14px}
+#aCode{display:grid;grid-template-rows:60px minmax(0,1fr) 171px;min-width:0;background:#19191d}
+#aTools span{color:#f7ce8c;font:15px monospace;margin-right:auto}
+#aRun,#aLog button,#coach button+button{background:#8bdec4;color:#142829;font-weight:650;padding:9px 16px}
+#aEditor{min-width:0;min-height:0;overflow:hidden}
+#aLog{overflow:auto;padding:17px 20px;font:14px/1.75 monospace;color:#c7c3ca;white-space:pre-wrap;overflow-wrap:anywhere}
+#aLog button{display:block;margin-top:8px;font:600 14px system-ui}
+#spot{position:fixed;pointer-events:none;border:2px solid #8eeed4;border-radius:10px;box-shadow:0 0 0 2500px #09091455,0 0 22px #61d5b855;z-index:93}
+#coach{position:fixed;width:309px;color:#f6f7fa;background:#202632;border:1px solid #547473;border-radius:14px;padding:19px;z-index:94;box-shadow:0 10px 32px #0006}
+#coach strong{color:#94ead0;font-size:16px}
+#coach p{line-height:1.5;font-size:14px}
+#coach button{margin-right:7px}
+#dock button{width:86px}
+.inLesson header :is(#folder,#run,#go,#url,#tools){display:none}
+.inLesson header #lang{margin-left:auto}
+.fieldguide{border-left:3px solid #90e2c6;padding:11px 15px;background:#253734;color:#bae8dd}

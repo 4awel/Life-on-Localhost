@@ -1,0 +1,9 @@
+{
+  "name": "life-on-localhost-game",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.cjs",
+    "setup:ai": "node setup.cjs --ai"
+  },
+  "engines": {"node": ">=22.12"}
+}

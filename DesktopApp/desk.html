@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><title>Life on Localhost · Studio</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval'; worker-src 'self' blob:; media-src blob:; img-src 'self' data:">
+<link rel="stylesheet" href="node_modules/@xterm/xterm/css/xterm.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="academy.css">
+<header><b>◩ &nbsp; Localhost</b><button id=folder>+ Папка</button><button id=save>Сохранить</button><button id=run>▶ FirstDay</button><input id=url value="http://localhost:3000" spellcheck=false><button id=go>↗</button><button id=tools>DevTools</button><button id=lang>EN</button></header>
+<nav><button id=lessons title="Lessons">JS</button><button id=tests title="Testing">✓</button><button id=board title="Kanban">▥</button><button id=team title="Team chat">@</button><button id=ai title="Mentor">AI</button><button id=explore title="Explorer">◫</button><button id=git>Git</button><button id=termBtn>&gt;_</button><button id=split title="Split">◧</button><button id=radio>♫</button></nav>
+<aside><div><small id=heading>EXPLORER</small><button id=rescan title="Refresh files" style="float:right;padding:1px 6px">↻</button></div><select id=roots><option value="-1">FirstDay</option></select>
+<div id=tree><div id=files></div><div id=folders></div><button id=add></button></div>
+<div hidden id=changes><button id=refresh>↻ Git status</button><button id=diff>Diff</button><pre></pre></div>
+<section hidden><small>♫ LOCAL RADIO</small><span id=track>—</span><audio controls></audio><input hidden type=file multiple accept="audio/*" id=pick><button id=music></button> <button id=next>⏭</button></section></aside>
+<main><div id=tabs></div><div id=panes><div id=editor></div><div id=second hidden></div><div id=target hidden></div></div>
+<div id=bottom hidden><div id=bar><div id=terminalTabs></div><span id=cwd></span><button id=divide>◫ Разделить</button><button id=stop>Ctrl C</button><button id=hide>×</button></div><div id=shells></div></div><article hidden id=work><div id=worktop><b id=topic></b><button id=return>×</button></div><div id=feed></div><div id=compose><textarea id=question maxlength=1400></textarea><button id=send>↗</button></div></article></main>
+<footer><span id=msg></span><time></time></footer>
+<script src="node_modules/@xterm/xterm/lib/xterm.js"></script><script src="node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+<script src="node_modules/monaco-editor/min/vs/loader.js"></script><script src="ui.js"></script><script src="team.js"></script>
+<script src="testing.js"></script><script src="academy.js"></script><script src="shell.js"></script>
